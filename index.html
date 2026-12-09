@@ -3,16 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Framework Anti Boncos Launch · Punya produk digital, tapi masih takut ngiklan di Meta Ads?</title>
-<meta name="description" content="Contek framework yang gue pakai buat jalanin iklan klien: 6 file tertulis buat lu yang punya produk digital tapi belum berani ngiklan di Meta Ads. Rp99.000.">
+<title>Framework Anti Boncos Launch · Ngiklan Meta Ads dari nol, mulai dari batas rugi</title>
+<meta name="description" content="6 file tertulis buat pemilik produk digital yang belum pernah ngiklan di Meta Ads. Coba kalkulator batas ruginya gratis di halaman ini. Rp99.000.">
 <meta property="og:title" content="Framework Anti Boncos Launch">
-<meta property="og:description" content="6 file tertulis, siap pakai, langsung contek buat jalanin iklan Meta Ads dengan lebih tenang.">
+<meta property="og:description" content="Sebelum ngiklan, hitung dulu berapa yang boleh lu rugiin. Coba kalkulatornya gratis.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="cover-framework.jpg">
 <meta name="theme-color" content="#050813">
 <!--
   TRACKING: Pixel 2111768422776057. Event: PageView, ViewContent, AddToCart.
-  AddToCart hanya dari tombol data-go="checkout" (tombol harga + sticky bar), lalu scroll ke form Scalev.
-  Tombol data-go="pricing" (hero + penutup) hanya scroll. InitiateCheckout dan Purchase terjadi di form Scalev.
+  AddToCart dikirim sekali per kunjungan, dari salah satu ini (mana yang duluan):
+  1) klik tombol data-go="checkout" (tombol harga + sticky bar), atau
+  2) klik pertama ke dalam form Scalev yang tertanam (deteksi fokus iframe).
+  Tombol data-go="pricing" / data-go="calc" hanya scroll. InitiateCheckout dan Purchase terjadi di form Scalev.
+  Parameter URL ?a=batasrugi atau ?a=bukti mengganti judul hero sesuai angle iklan.
 -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -31,117 +35,117 @@ fbq('track', 'PageView');
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zfcpz7m4y3");
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Sora:wght@700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--gutter:20px;--btn:#3f6df5;--btn-hover:#5580ff}
+:root{--gutter:20px;--btn:#3f6df5;--btn-hover:#5580ff;--blue:#4d7cff;--cyan:#5fb8ff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:#050813;color:#eef1fb;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17px;line-height:1.65;padding-bottom:84px}
+body{background:#050813;color:#eef1fb;font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:17px;line-height:1.65;padding-bottom:84px}
 .wrap{max-width:680px;margin:0 auto;padding:0 var(--gutter)}
-section{background:var(--sbg);color:var(--fg);padding:68px 0}
+section{background:var(--sbg);color:var(--fg);padding:64px 0}
 .s-deep{--sbg:#050813;--fg:#eef1fb;--muted:#a3accb;--rule:rgba(255,255,255,.14);--num:#5fb8ff;--card:rgba(255,255,255,.05)}
 .s-navy{--sbg:#0c1538;--fg:#eef1fb;--muted:#a9b3d6;--rule:rgba(255,255,255,.15);--num:#5fb8ff;--card:rgba(255,255,255,.06)}
 .s-light{--sbg:#eef1f8;--fg:#0b1022;--muted:#475173;--rule:#cdd4e6;--num:#2447c9;--card:#fff}
 a{color:var(--num)}
-h1,h2,h3{line-height:1.15;letter-spacing:-.015em;color:var(--fg);font-weight:800}
-h1{font-size:clamp(32px,8.6vw,52px);margin-bottom:20px}
-h2{font-size:clamp(26px,6.4vw,36px);margin-bottom:18px}
-p{margin-bottom:16px}
-p:last-child{margin-bottom:0}
-.lead{font-size:clamp(18px,4.6vw,21px);line-height:1.5;color:var(--muted);margin-bottom:26px}
+h1,h2,h3{font-family:Sora,'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.15;letter-spacing:-.02em;color:var(--fg);font-weight:800}
+h1{font-size:clamp(31px,8.4vw,50px);margin-bottom:20px}
+h2{font-size:clamp(25px,6.2vw,34px);margin-bottom:16px}
+h3{font-size:20px;margin-bottom:8px}
+p{margin-bottom:16px}p:last-child{margin-bottom:0}
+.lead{font-size:clamp(18px,4.6vw,20px);line-height:1.55;color:var(--muted);margin-bottom:26px}
 .muted{color:var(--muted)}.small{font-size:14.5px;line-height:1.6}
-.hl{color:var(--num)}
-section.hero{padding:30px 0 64px}
-.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted);margin-bottom:40px}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.lab{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--num);margin-bottom:14px;display:block}
+.hl{color:var(--blue);text-shadow:0 0 28px rgba(77,124,255,.55)}
+
+/* hero */
+section.hero{padding:28px 0 60px;background:radial-gradient(700px 420px at 100% 0,rgba(77,124,255,.22),transparent 70%),#050813}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted);margin-bottom:44px}
 .top b{color:var(--fg);font-size:17px}
 .facts{margin-top:16px;font-size:14.5px;color:var(--muted)}
-  
+.facts b{color:#fff}
+
 /* tombol */
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--btn);color:#fff;text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.005em;padding:17px 30px;border-radius:8px;transition:background .15s,transform .15s}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--btn);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:17px 28px;border-radius:10px;transition:background .15s,transform .15s;border:0;cursor:pointer;font-family:inherit}
 .btn:hover{background:var(--btn-hover);transform:translateY(-1px)}
 .btn .ar{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
 .btn:hover .ar{transform:translateX(4px)}
-.btn:after{content:"";position:absolute;top:0;bottom:0;left:0;width:34%;z-index:-1;pointer-events:none;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.5),rgba(255,255,255,0));transform:translateX(-160%) skewX(-20deg);animation:shine 4.5s ease-in-out 1.5s infinite}
+.btn:after{content:"";position:absolute;top:0;bottom:0;left:0;width:34%;z-index:-1;pointer-events:none;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));transform:translateX(-160%) skewX(-20deg);animation:shine 4.5s ease-in-out 1.5s infinite}
 @keyframes shine{0%,62%{transform:translateX(-160%) skewX(-20deg)}100%{transform:translateX(420%) skewX(-20deg)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:after{animation:none;display:none}.btn .ar{transition:none}}
-.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #8fb4ff;outline-offset:3px}
+.btn.ghost{background:transparent;border:1.5px solid var(--rule);color:var(--fg)}
+.btn.ghost:after{display:none}
 .btn.block{display:flex;width:100%}
+.btn:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8fb4ff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:after{animation:none;display:none}}
 
-/* analisis: kartu per tahap */
-.steps{list-style:none;margin:22px 0}
-.steps>li{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-.g-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
-.g-h b{font-size:18px}
-.chip{flex:none;font-size:13px;font-weight:700;color:var(--num);border:1px solid var(--num);border-radius:999px;padding:2px 10px;white-space:nowrap}
-.steps p{margin-bottom:8px;font-size:16px}
-.steps p:last-child{margin-bottom:0}
-.steps i{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:1px}
+/* kalkulator */
+.calc{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:22px 18px;box-shadow:0 12px 34px rgba(12,21,56,.08)}
+.calc .row{display:grid;gap:6px;margin-bottom:14px}
+.calc label{font-weight:700;font-size:15.5px}
+.calc label small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+.inp{display:flex;align-items:center;border:1.5px solid #c9d0e2;border-radius:10px;background:#fbfcff;overflow:hidden}
+.inp span{padding:0 4px 0 14px;color:var(--muted);font-weight:700}
+.inp input{flex:1;min-width:0;border:0;background:transparent;font:700 20px 'JetBrains Mono',ui-monospace,monospace;color:#0b1022;padding:12px 14px 12px 6px}
+.inp input:focus{outline:none}.inp:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(77,124,255,.18)}
+.out{margin-top:18px;border-top:1px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}
+.out div span{display:block;font-size:13.5px;color:var(--muted);line-height:1.35}
+.out div b{display:block;font:700 clamp(21px,5.6vw,26px) 'JetBrains Mono',ui-monospace,monospace;color:#0b1022;letter-spacing:-.02em;margin-top:2px}
+.out div.key b{color:#2447c9}
+.verdict{margin-top:16px;background:#eef3ff;border:1px solid #c8d6ff;border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.6;color:#1b2547}
+.verdict.warn{background:#fff6e5;border-color:#f1d49a}
+.calc-note{margin-top:12px;font-size:13.5px;color:var(--muted)}
 
-/* alasan */
-.why{list-style:none;counter-reset:w;margin:22px 0}
-.why li{counter-increment:w;position:relative;padding:0 0 22px 46px}
-.why li:before{content:counter(w);position:absolute;left:0;top:-2px;font-weight:800;font-size:28px;color:var(--num)}
-.why b{display:block;font-size:19px;margin-bottom:4px}
-
-/* file */
+/* list file */
 .files{list-style:none;margin:22px 0}
-.files li{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:14px 0;border-top:1px solid var(--rule)}
+.files li{display:grid;grid-template-columns:30px 1fr;gap:2px 14px;padding:14px 0;border-top:1px solid var(--rule)}
 .files li:last-child{border-bottom:1px solid var(--rule)}
-.files b{display:block;font-size:18px}
-.files span.d{display:block;color:var(--muted);font-size:15.5px;line-height:1.5}
-.files em{flex:none;font-style:normal;font-size:13px;font-weight:700;color:var(--num);padding-top:3px;white-space:nowrap}
-
-/* urutan kerja */
-.flow{list-style:none;margin:22px 0}
-.flow li{display:grid;grid-template-columns:34px 1fr;gap:4px 14px;padding:12px 0}
-.flow .n{width:34px;height:34px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-weight:800}
-.flow b{font-size:18px}
-.flow small{color:var(--num);font-weight:700;font-size:13px;margin-left:6px}
-.flow span.d{display:block;color:var(--muted);font-size:15.5px;line-height:1.5}
+.files .n{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;color:var(--num);font-size:15px;padding-top:2px}
+.files b{display:block;font-size:17.5px;line-height:1.35}
+.files span.d{display:block;color:var(--muted);font-size:15px;line-height:1.5;margin-top:3px}
 
 /* bukti */
-.who{display:flex;align-items:center;gap:16px;margin:20px 0 24px;padding:14px;border:1px solid var(--rule);border-radius:12px}
-.who img{flex:none;width:84px;height:auto;border-radius:10px}
-.who b{display:block;font-size:19px}
-.who span{color:var(--muted);font-size:15px}
-.shot img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}.shot img[height="1287"]{max-width:560px;margin:0 auto}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px;margin:22px 0}
-.stat b{display:block;font-size:clamp(26px,7vw,36px);letter-spacing:-.02em;line-height:1.1;color:var(--num);font-variant-numeric:tabular-nums}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
+.shot figcaption{margin-top:10px;font-size:14px;line-height:1.55;color:var(--muted)}
+.shot figcaption b{color:var(--fg)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;margin:22px 0}
+.stat b{display:block;font:700 clamp(25px,7vw,34px) 'JetBrains Mono',ui-monospace,monospace;letter-spacing:-.03em;line-height:1.1;color:#fff}
 .stat span{font-size:14px;color:var(--muted)}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:6px 0 16px}
-th,td{padding:10px 8px 10px 0;text-align:left;border-top:1px solid var(--rule);font-size:15.5px}
-th{font-size:13.5px;color:var(--muted);font-weight:600;border-top:0;border-bottom:1px solid var(--muted)}
-td:last-child,th:last-child{text-align:right;padding-right:0}
-tr.weak td{color:var(--muted)}
-tr:last-child td{border-bottom:1px solid var(--rule)}
+.who{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:14px;border:1px solid var(--rule);border-radius:12px;background:var(--card)}
+.who img{flex:none;width:76px;height:auto;border-radius:10px}
+.who b{display:block;font-size:19px}
+.who span{display:block;color:var(--muted);font-size:15px;line-height:1.45}
+.clients{display:grid;grid-template-columns:1fr;gap:8px;margin:16px 0}
+.clients .c{overflow:hidden;border-radius:8px;background:#fff;aspect-ratio:1265/400}
+.clients img{display:block;width:118%;max-width:none;height:auto;margin:0 0 0 -9%}
+.peek{display:grid;gap:26px;margin:24px 0 0}
 
 /* harga */
-.hero-gif{max-width:480px;margin:28px 0 26px}.hero-gif img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
-.pcard{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:28px 20px 24px;box-shadow:0 10px 30px rgba(12,21,56,.08);margin:0 0 22px}
-.pcard h2{text-align:center;margin-bottom:6px}
-.stat b.w{color:#fff}
-.shot figcaption{margin-top:8px;font-size:13px;color:var(--muted)}
-.proofs{display:grid;gap:22px;margin:26px 0}
-.clients{display:grid;grid-template-columns:1fr;gap:8px;margin:18px 0 16px}.crow{display:contents}.clients .c{overflow:hidden;border-radius:8px;background:#fff;aspect-ratio:1265/400}.clients img{display:block;width:118%;max-width:none;height:auto;margin:0 0 0 -9%}
-.pcard .pwho{margin:0 0 6px;background:transparent}.pcard .pwho img{width:112px;border-radius:10px}.pcard .pwho b{font-size:20px;line-height:1.25;margin-bottom:4px}
-.stack{margin:18px 0 6px}
-.stack td:last-child{text-align:right;white-space:nowrap}
-.stack tr.sum td{font-weight:700}
-.price{text-align:center;margin:10px 0 4px}
-.price s{display:block;color:var(--muted);font-size:20px;margin-bottom:2px}
-.price b{font-size:clamp(46px,12vw,58px);letter-spacing:-.03em;line-height:1}
-.ck{background:rgba(34,197,94,.13);border:1px solid rgba(22,163,74,.5);border-radius:12px;padding:14px 16px;font-size:15px;color:var(--muted);margin:14px 0 0}
+.pcard{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:26px 20px 24px;box-shadow:0 10px 30px rgba(12,21,56,.08)}
+.pcard .pt{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.pcard .pt img{width:96px;border-radius:10px;flex:none}
+.pcard .pt b{display:block;font-family:Sora,sans-serif;font-size:20px;line-height:1.25}
+.pcard .pt span{display:block;color:var(--muted);font-size:15px}
+.stack{width:100%;border-collapse:collapse;margin:18px 0 6px}
+.stack td{padding:10px 0;border-top:1px solid var(--rule);font-size:15.5px}
+.stack td:last-child{text-align:right;white-space:nowrap;color:var(--muted);font-size:14px}
+.stack tr:last-child td{border-bottom:1px solid var(--rule)}
+.price{text-align:center;margin:18px 0 2px}
+.price b{display:block;font:800 clamp(44px,12vw,56px) Sora,sans-serif;letter-spacing:-.03em;line-height:1}
+.price span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted)}
+.ck{background:rgba(34,197,94,.12);border:1px solid rgba(22,163,74,.45);border-radius:12px;padding:14px 16px;font-size:15px;color:var(--muted);margin:16px 0 0}
 .ck b{color:var(--fg)}
-.form-embed{margin:26px 0 0;scroll-margin-top:12px}
+.form-embed{margin:22px 0 0;scroll-margin-top:12px}
 .form-embed iframe{display:block;width:100%;min-height:900px;border:0;background:transparent}
 .form-alt{margin-top:14px;font-size:14px;color:var(--muted)}
-.guar{margin-top:18px;font-size:15px;color:var(--muted)}
+.guar{margin-top:16px;font-size:15px;color:var(--muted)}
 .guar b{color:var(--fg)}
 
 /* cocok */
-.cols{display:grid;gap:32px}
+.cols{display:grid;gap:30px}
 .cols ul{list-style:none}
 .cols li{padding:6px 0 6px 26px;position:relative}
-.cols h3{font-size:20px;margin-bottom:8px}
 .yes li:before{content:"";position:absolute;left:0;top:16px;width:11px;height:6px;border-left:2px solid var(--num);border-bottom:2px solid var(--num);transform:rotate(-45deg) translateY(-3px)}
 .no li:before{content:"";position:absolute;left:1px;top:19px;width:10px;height:2px;background:var(--muted)}
 @media(min-width:720px){.cols{grid-template-columns:1fr 1fr;gap:44px}}
@@ -149,62 +153,23 @@ tr:last-child td{border-bottom:1px solid var(--rule)}
 /* faq */
 details{border-top:1px solid var(--rule)}
 details:last-of-type{border-bottom:1px solid var(--rule)}
-summary{list-style:none;cursor:pointer;padding:16px 36px 16px 0;font-weight:700;font-size:18px;position:relative}
+summary{list-style:none;cursor:pointer;padding:16px 36px 16px 0;font-weight:700;font-size:17.5px;position:relative}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";position:absolute;right:4px;top:10px;font-size:26px;font-weight:400;color:var(--num)}
 details[open] summary:after{content:"\2212"}
 details p{padding:0 0 18px;color:var(--muted);font-size:16px}
 
-.final h2{font-size:clamp(28px,7vw,42px)}
-.disc{margin-top:30px;font-size:13.5px;line-height:1.6;color:var(--muted)}
-footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
+.disc{margin-top:28px;font-size:13.5px;line-height:1.6;color:var(--muted)}
 footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
+footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
 
 .bar-sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0c1538;border-top:1px solid rgba(255,255,255,.14);padding:10px var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:14px;transform:translateY(110%);transition:transform .25s}
 .bar-sticky.on{transform:none}
 .bar-sticky .p{font-weight:800;font-size:20px;line-height:1.15}
 .bar-sticky .p small{display:block;font-weight:500;font-size:12.5px;color:#a9b3d6}
 .bar-sticky .btn{padding:13px 20px;font-size:16px;white-space:nowrap}
-@media(min-width:720px){body{font-size:18px;padding-bottom:0}.bar-sticky{display:none}section{padding:88px 0}.wrap{max-width:720px}}
+@media(min-width:720px){body{font-size:18px;padding-bottom:0}.bar-sticky{display:none}section{padding:84px 0}.wrap{max-width:720px}}
 @media(prefers-reduced-motion:reduce){.bar-sticky{transition:none}}
-
-.qs{list-style:none;margin:6px 0 22px}.qs li{padding:12px 16px;margin-bottom:10px;background:rgba(250,204,21,.20);border:1px solid rgba(202,138,4,.38);border-radius:12px;font-size:16.5px;font-style:italic}
-.fcards{list-style:none;margin:22px 0;display:grid;gap:12px}
-.fc{display:flex;align-items:center;gap:16px;padding:12px;border:1px solid var(--rule);border-radius:12px}
-.fic{flex:none;width:44px;height:44px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin:0 4px 0 2px}
-.ft b{display:block;font-size:18px;line-height:1.25;margin-bottom:3px}
-.ft .d{display:block;color:var(--muted);font-size:15px;line-height:1.5}
-.ft em{display:inline-block;margin-top:6px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--num);border:1px solid var(--num);border-radius:999px;padding:1px 10px}
-.peek{gap:26px}.peek .shot a{display:block}.peek figcaption{margin-top:10px;font-size:14.5px;line-height:1.55;color:var(--muted)}.peek figcaption b{color:var(--fg)}
-.outs{list-style:none;margin:0 0 16px}.outs li{position:relative;padding:8px 0 8px 30px}.outs li:before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--num);border-bottom:2px solid var(--num);transform:rotate(-45deg)}
-.ul{text-decoration:underline;text-decoration-color:#4d7cff;text-decoration-thickness:4px;text-underline-offset:7px;text-decoration-skip-ink:none}
-.mark {
-  background: linear-gradient(
-    104deg,
-    rgba(255,223,50,0) .9%,
-    rgba(255,223,50,.9) 2.4%,
-    rgba(255,223,50,.8) 6%,
-    rgba(255,223,50,.9) 96%,
-    rgba(255,223,50,0) 98%
-  );
-  padding: .04em .28em;
-  margin: 0 -.14em;
-  border-radius: .3em .8em .3em .8em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
-
-/* Teks gelap agar tetap terbaca di atas stabilo */
-.s-deep .mark,
-.s-navy .mark {
-  color: #0b1022;
-}
-
-.stat b{color:#fff}
-.hero-gif{max-width:480px;margin:6px 0 26px}
-.me{background:rgba(243,238,228,.10);border-radius:14px;padding:24px 20px;margin-top:6px}
-.me p{font-style:italic;font-size:16px;line-height:1.7}
-.who span{line-height:1.45;display:block}
 </style>
 </head>
 <body>
@@ -212,139 +177,98 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
 <section class="hero s-deep" id="atas">
   <div class="wrap">
     <div class="top"><b>@ejjaarf</b><span>Meta Ads Specialist</span></div>
-    <h1>Punya produk digital, tapi <span class="ul">masih takut ngiklan di Meta Ads?</span></h1>
-    <figure class="hero-gif"><img src="Leo.gif" width="480" height="270" alt="Leonardo DiCaprio"></figure>
-    <p class="lead">Ini <strong>6 file tertulis</strong> yang nuntun lu dari riset calon pembeli sampai iklan nyala dalam 7 hari. <span class="mark"> Batas ruginya lu tentuin sendiri sebelum keluar duit, </span> jadi lu tau kapan harus berhenti, bahkan kalau lu belum pernah ngiklan sama sekali.</p>
-    <a class="btn" href="#beli" data-cta="hero" data-go="pricing" data-to="beli">Gue Mau Frameworknya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <p class="facts"><b style="color:#fff">Rp99.000</b> sekali bayar &middot; PDF + kalkulator Excel &middot; dikirim ke email dan WhatsApp</p>
+    <span class="lab" id="h-lab">Buat yang punya produk digital, belum pernah ngiklan</span>
+    <h1 id="h-title">Sebelum ngiklan di Meta Ads, <span class="hl">hitung dulu batas ruginya.</span></h1>
+    <p class="lead" id="h-lead">Wajar kok kalau masih ragu ngiklan karena takut duitnya habis tapi gak ada yang beli. Gue juga selalu mulai dari situ tiap pegang iklan klien: hitung dulu batas ruginya, baru jalan pelan-pelan dari bikin fan page sampai optimasi. Lu bisa coba kalkulatornya di bawah, gratis dan gak perlu daftar.</p>
+    <a class="btn" href="#kalkulator" data-cta="hero" data-go="calc" data-to="kalkulator">Coba hitung dulu<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="facts">Framework lengkapnya <b>Rp99.000</b> sekali bayar &middot; 6 file tertulis &middot; dikirim ke email dan WhatsApp</p>
   </div>
 </section>
 
-<section class="s-light" id="masalah">
+<section class="s-light" id="kalkulator">
   <div class="wrap">
-    <h2>Takut ngiklan itu wajar</h2>
-    <p>Produk udah siap, udah ada yang beli lewat konten organik. Tapi tiap mau ngiklan di Meta Ads, selalu mikir:</p>
-    <ul class="qs">
-      <li>&ldquo;Kalau duitnya abis dan gak ada yang beli gimana?&rdquo;</li>
-      <li>&ldquo;Gue belum pernah ngiklan di Meta Ads dan gak ngerti baca angka di Ads Manager?&rdquo;</li>
-      <li>&ldquo;Kapan harus stop, optimasi, atau scale biar profit gue maksimal?&rdquo;</li>
-      <li>&ldquo;Gimana strateginya biar iklan gue gak boncos?&rdquo;</li>
-      <li>&ldquo;Follower gue belum banyak, emang bisa?&rdquo;</li>
+    <span class="lab">Kalkulator batas rugi &middot; gratis</span>
+    <h2>Isi 3 angka, lihat batas rugi lu</h2>
+    <p class="muted">Pakai angka produk lu sendiri ya. Hitungannya jalan di HP lu aja, gak ada data yang dikirim ke mana-mana.</p>
+    <div class="calc">
+      <div class="row"><label for="c-harga">Harga jual produk</label><div class="inp"><span>Rp</span><input id="c-harga" inputmode="numeric" autocomplete="off" value="99.000"></div></div>
+      <div class="row"><label for="c-fee">Biaya per penjualan<small>Fee payment gateway, platform, atau biaya lain tiap ada yang beli</small></label><div class="inp"><span>Rp</span><input id="c-fee" inputmode="numeric" autocomplete="off" value="3.000"></div></div>
+      <div class="row"><label for="c-budget">Budget test yang rela lu keluarin<small>Uang yang siap habis buat nge-test iklan. Ini batas rugi lu.</small></label><div class="inp"><span>Rp</span><input id="c-budget" inputmode="numeric" autocomplete="off" value="500.000"></div></div>
+      <div class="out" aria-live="polite">
+        <div class="key"><span>Batas rugi per penjualan (CPA maksimal)</span><b id="o-cpa">-</b></div>
+        <div><span>Break-even ROAS</span><b id="o-roas">-</b></div>
+        <div><span>Spend minimum sebelum 1 konsep iklan dinilai</span><b id="o-min">-</b></div>
+        <div class="key"><span>Konsep iklan yang sanggup dinilai penuh</span><b id="o-n">-</b></div>
+      </div>
+      <div class="verdict" id="o-text">Isi angkanya dulu.</div>
+      <p class="calc-note">Spend minimum = 2 &times; CPA maksimal, aturan yang sama dengan kalkulator di framework.</p>
+    </div>
+    <p style="margin-top:22px">Ini baru 1 dari 7 sheet di kalkulator lengkapnya. Di versi lengkapnya ada forecasting, dashboard harian, sama aturan kapan tiap konsep iklan sebaiknya di-stop, ditahan, atau dilanjutin. Terus ada 5 file lain yang nemenin lu sampai iklannya nyala.</p>
+    <a class="btn" href="#beli" data-cta="kalkulator" data-go="pricing" data-to="beli">Lihat isi framework-nya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section class="s-deep" id="isi">
+  <div class="wrap">
+    <span class="lab">Isi framework</span>
+    <h2>6 file, disusun jadi urutan 7 hari</h2>
+    <p class="muted">Semuanya dalam bentuk tulisan, jadi enak dibuka pelan-pelan sambil lu ngerjain langsung di Ads Manager.</p>
+    <ul class="files">
+      <li><span class="n">01</span><div><b>Prompt Research ICP</b><span class="d">Cari tau siapa calon pembeli lu, masalahnya apa, dan bahasa yang mereka pakai. Hari 1&ndash;2.</span></div></li>
+      <li><span class="n">02</span><div><b>Framework Testing Creative</b><span class="d">Gali angle iklan dari 5 sumber, bikin 4&ndash;5 konsep yang beda beneran, dan aturan nentuin creative yang menang. Hari 2&ndash;4.</span></div></li>
+      <li><span class="n">03</span><div><b>Panduan Advanced Setup Campaign</b><span class="d">Dari bikin fan page dan akun iklan, pasang Pixel, tes event, sampai klik Publish. Pakai screenshot tiap langkah. Hari 3&ndash;4.</span></div></li>
+      <li><span class="n">04</span><div><b>ROAS Kalkulator + Forecasting (Excel)</b><span class="d">Versi lengkap kalkulator di atas: batas rugi, budget test, proyeksi hasil, dan dashboard per konsep. Hari 1 dan 6&ndash;7.</span></div></li>
+      <li><span class="n">05</span><div><b>Kamus Metric + Dashboard</b><span class="d">Arti tiap angka di Ads Manager, urutan bacanya, dan kalau angkanya aneh harus curiga ke mana. Hari 6&ndash;7.</span></div></li>
+      <li><span class="n">06</span><div><b>Framework Testing Campaign &amp; SOP Evaluasi</b><span class="d">Kapan mulai nilai iklan, dan aturan tertulis buat STOP, TEST ULANG, KILL, LANJUTKAN, atau TAHAN. Hari 4 dan 7.</span></div></li>
     </ul>
-    <p><strong>Iya bisa, serius.</strong></p>
-    <p><span class="mark"> Ngiklan di Meta Ads gak harus nunggu follower banyak dulu kok, </span> justru salah satu jalan terbaik buat produk lu lebih dilihat banyak orang.</p>
+    <div class="peek">
+      <figure class="shot"><img src="preview-testing-campaign.jpg" width="1200" height="864" loading="lazy" decoding="async" alt="Cuplikan Framework Testing Campaign: sembilan langkah dalam tiga fase (sebagian di-blur)"><figcaption><b>Cuplikan File 6.</b> Sembilan langkah dari angka sampai keputusan. Sebagian sengaja di-blur.</figcaption></figure>
+      <figure class="shot"><img src="preview-setup.jpg" width="830" height="630" loading="lazy" decoding="async" alt="Cuplikan Panduan Setup Campaign: tes event di Events Manager"><figcaption><b>Cuplikan File 3.</b> Tiap langkah setup ada screenshot-nya, termasuk ngetes Pixel sebelum iklan nyala.</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <section class="s-navy" id="bukti">
   <div class="wrap">
-    <h2>&ldquo;Tapi gue nol banget, belum pernah ngiklan&rdquo;</h2>
-    <p>Justru itu alasan framework ini dibikin. Isinya urutan kerja yang <span class="mark"> gue pakai sendiri buat iklan klien, ditulis step by step buat yang baru mulai. </span> Lu tinggal ikutin urutannya sambil buka Ads Manager.</p>
-    <p>Contoh hasilnya di salah satu produk digital klien gue: nilai pembelian Rp53,3 juta dengan ROAS 2,96x, dalam sekitar 40 hari pertama.</p>
-    <figure class="shot"><img src="proof-53jt-nilai.jpg" width="1009" height="946" loading="lazy" decoding="async" alt="Screenshot Ads Manager 10 Sep sampai 20 Okt 2026: total spend Rp17.986.312, nilai pembelian Rp53.298.993, ROAS 2,96"></figure>
+    <span class="lab">Yang nulis</span>
+    <h2>Urutan kerja yang gue pakai buat iklan klien</h2>
+    <div class="who">
+      <img src="Ejja%20Arf%20(1).png" width="1024" height="1277" loading="lazy" decoding="async" alt="Ejja Arf">
+      <div><b>Ejja Arf</b><span>Meta Ads Specialist. Ngelola iklan buat bisnis dan produk digital klien.</span></div>
+    </div>
+    <p>Framework ini gue tulis dari urutan kerja yang gue pakai tiap kali nyalain iklan klien: hitung batas rugi, riset calon pembeli, test beberapa konsep, baru putusin mana yang di-scale. Ini salah satu hasilnya, di produk digital klien gue:</p>
+    <figure class="shot"><img src="proof-53jt-nilai.jpg" width="1009" height="946" loading="lazy" decoding="async" alt="Screenshot Ads Manager 10 Sep sampai 20 Okt 2026: total spend Rp17.986.312, nilai pembelian Rp53.298.993, ROAS 2,96"><figcaption>10 Sep sampai 20 Okt 2026, 6 konsep iklan di-test, 5 di-scale.</figcaption></figure>
     <div class="stats">
       <div class="stat"><b>Rp17,99 jt</b><span>modal iklan</span></div>
       <div class="stat"><b>Rp53,3 jt</b><span>nilai pembelian</span></div>
       <div class="stat"><b>537</b><span>pembelian</span></div>
       <div class="stat"><b>2,96x</b><span>ROAS</span></div>
     </div>
-    <table>
-      <thead><tr><th>Konsep</th><th>ROAS</th><th>Pembelian</th><th>Spend</th></tr></thead>
-      <tbody>
-        <tr><td>CP1</td><td>2,86</td><td>123</td><td>Rp4,26 jt</td></tr>
-        <tr><td>CP2</td><td>2,99</td><td>75</td><td>Rp2,48 jt</td></tr>
-        <tr><td>CP3</td><td>3,33</td><td>136</td><td>Rp4,06 jt</td></tr>
-        <tr><td>CP4</td><td>2,97</td><td>75</td><td>Rp2,55 jt</td></tr>
-        <tr><td>CP5</td><td>3,07</td><td>98</td><td>Rp3,14 jt</td></tr>
-        <tr><td>CP6</td><td>1,98</td><td>30</td><td>Rp1,50 jt</td></tr>
-      </tbody>
-    </table>
-    <p>Gue test 6 konsep iklan. 5 jalan di ROAS 2,86 sampai 3,33 lalu di-scale, 1 konsep (CP6) di ROAS 1,98, masih di atas batas rugi produk ini. Cara milih konsep dan kapan scale itu yang gue tulis di framework.</p>
-    <h3 style="margin:30px 0 0;font-size:20px">Klien lain</h3>
-    <div class="proofs">
-      <figure class="shot"><img src="proof-41jt.jpg" width="1822" height="1253" loading="lazy" decoding="async" alt="Screenshot Ads Manager 10 sampai 29 Sep 2026: spend Rp13.726.725, nilai pembelian Rp41.659.284, ROAS 3,03, 421 pembelian"><figcaption>10 sampai 29 Sep 2026: spend Rp13,73 jt, nilai pembelian Rp41,66 jt, 421 pembelian, ROAS 3,03.</figcaption></figure>
-      <figure class="shot"><img src="proof-68jt-2.jpg" width="925" height="1085" loading="lazy" decoding="async" alt="Screenshot Ads Manager 10 Sep sampai 10 Okt 2026: spend Rp24.558.524, nilai pembelian Rp68.331.549, ROAS 2,78"><figcaption>10 Sep sampai 10 Okt 2026: spend Rp24,56 jt, nilai pembelian Rp68,33 jt, ROAS 2,78.</figcaption></figure>
-    </div>
-    <p style="margin:24px 0 0">Beberapa akun yang pernah gue tangani:</p>
-    <div class="clients"><div class="crow"><div class="c"><img src="rinanti-hasari.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Rinanti Hasari"></div><div class="c"><img src="romy-rafael.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Romy Rafael"></div><div class="c"><img src="sonny-tulung.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Sonny Tulung"></div><div class="c"><img src="bossexcel.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram bossexcel.id"></div></div><div class="crow"><div class="c"><img src="coach-alfian.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Coach Alfian"></div><div class="c"><img src="gizinusantara.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Gizi Nusantara"></div><div class="c"><img src="pusat-jersey-solo.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Pusat Jersey Solo"></div><div class="c"><img src="solo-advertising.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Octrash Advertising"></div></div></div>
-    <p class="muted small">Ini hasil klien gue, bukan janji hasil. Hasil tiap orang bisa berbeda tergantung produk, market, dan eksekusinya.</p>
-  </div>
-</section>
-
-<section class="s-deep" id="solusi">
-  <div class="wrap">
-    <h2>Framework Anti Boncos Launch: 6 file, tinggal ikutin</h2>
-    <p>Gue rangkum cara gue jalanin iklan klien jadi 6 file tertulis. Gak ada video, gak ada teori panjang. Lu buka, ikutin, isi angkanya.</p>
-    <ul class="fcards"><li class="fc"><svg class="fic" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg><div class="ft"><b>Prompt Research ICP</b><span class="d">Riset siapa calon pembeli lu, masalahnya, dan bahasanya, pakai prompt siap pakai</span><em>Hari 1&ndash;2</em></div></li><li class="fc"><svg class="fic" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><div class="ft"><b>Framework Testing Creative</b><span class="d">Aturan testing & menemukan winning creative iklan</span><em>Hari 2&ndash;4</em></div></li><li class="fc"><svg class="fic" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><div class="ft"><b>Panduan Advanced Setup Campaign</b><span class="d">Setup campaign dari bikin fan page sampai iklan tayang, termasuk pasang Pixel dan tes event</span><em>Hari 3&ndash;4</em></div></li><li class="fc"><svg class="fic" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg><div class="ft"><b>ROAS Kalkulator + Forecasting (Excel)</b><span class="d">Hitung batas rugi per penjualan, break-even ROAS, spend minimum per konsep, dan proyeksi hasil dari angka produk lu sendiri</span><em>Hari 1 dan 6&ndash;7</em></div></li><li class="fc"><svg class="fic" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path d="M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3V4z"/><path d="M5 17a3 3 0 013-3h10"/></svg><div class="ft"><b>Kamus Metric + Dashboard</b><span class="d">Arti tiap angka di Ads Manager dan cara nyatetnya</span><em>Hari 6&ndash;7</em></div></li><li class="fc"><svg class="fic" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L6.8 5M3.5 12l1.2 1.2L6.8 11M3.5 18l1.2 1.2L6.8 17"/></svg><div class="ft"><b>Framework Testing Campaign & SOP Evaluasi dan Optimasi</b><span class="d">Kapan mulai nilai, gimana cara testing iklannya, kapan stop, tahan, kill atau scale, dan apa yang dibenerin per tahap</span><em>Hari 4 dan 7</em></div></li></ul>
-    <p>Hasil akhirnya bukan langsung jaminan penjualan.<span class="mark"> Tapi lu ngiklan dengan terstruktur, punya aturan tertulis untuk optimasi by data bukan dengan feeling. </span></p>
-    <a class="btn" href="#beli" data-cta="solusi" data-go="pricing" data-to="beli" style="margin-top:6px">Ambil 6 File-nya, Rp99.000<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </div>
-</section>
-
-<section class="s-navy" id="urutan">
-  <div class="wrap">
-    <h2>Urutan kerjanya: 5 langkah dalam 7 hari</h2>
-    <p class="muted">Semua file disusun dalam satu urutan, jadi lu gak perlu bingung mulai dari mana dulu.</p>
-    <ol class="flow">
-      <li><span class="n">1</span><div><b>Tulis</b><small>Hari 1</small><span class="d">Research ICP produknya dan tulis batas rugi dan budget test.</span></div></li>
-      <li><span class="n">2</span><div><b>Bikin</b><small>Hari 1&ndash;2</small><span class="d">Beberapa konsep iklan dengan angle beda dari konten yang udah lu punya, plus copy-nya.</span></div></li>
-      <li><span class="n">3</span><div><b>Pasang</b><small>Hari 3</small><span class="d">Tracking yang bisa lu buktiin di Test Events.</span></div></li>
-      <li><span class="n">4</span><div><b>Nyalain</b><small>Hari 4</small><span class="d">Setup campaign sampai tombol Publish.</span></div></li>
-      <li><span class="n">5</span><div><b>Putusin</b><small>Hari 6&ndash;7</small><span class="d">Baca angka, lalu tahan, benerin, matiin, atau scale pakai aturan tertulis. Pembacaan pertama jatuh 72 jam setelah Publish.</span></div></li>
-    </ol>
-    <p class="muted small">7 hari ini jadwal kerja yang selalu gue pake sebelum nyalain iklan klien. Strategi dan langkah lengkapnya gue tulis di framework. Tugas lu tinggal ikutin step by stepnya aja!</p>
-  </div>
-</section>
-
-<section class="s-deep" id="profil">
-  <div class="wrap">
-    <h2>Kenalin, gue Ejja</h2>
-    <div class="who">
-      <img src="Ejja%20Arf%20(1).png" width="1024" height="1277" loading="lazy" decoding="async" alt="Ejja Arf, Meta Ads Specialist">
-      <div><b>Ejja Arf</b><span>Meta Ads Specialist<br>7 Years Experience of Digital Marketing</span></div>
-    </div>
-    <div class="me">
-      <p>"Setiap gue mau running iklan, gue selalu bikin persiapan yang matang supaya hasilnya memuaskan, mulai dari forecasting, research ICP, siapin konten, landing page, tracking, sampai bikin SOP evaluasi dan optimasinya"</p>
-      <p><span class="mark"> Nah, semua alur kerja itu gue rangkum jadi sebuah Framework yang ramah untuk pemula, bisa langsung dicontek buat jalanin iklan produk lu. </span> Gak pake video, semuanya tertulis biar bisa langsung pake sambil buka dashboard Ads Manager.</p>
-    </div>
-  </div>
-</section>
-
-<section class="s-navy" id="isi">
-  <div class="wrap">
-    <h2>Sekilas isi framework-nya</h2>
-    <p>Ini cuplikan halaman asli dari file-nya, biar lu tau persis apa yang lu beli.</p>
-    <div class="proofs peek">
-      <figure class="shot"><img src="preview-testing-creative.jpg" width="1200" height="682" loading="lazy" decoding="async" alt="Cuplikan Framework Testing Creative: gali 5 sumber, pilih 3 angle yang berbeda (sebagian di-blur)"><figcaption><b>Framework Testing Creative.</b> Cara gali angle dari 5 sumber, lalu milih angle yang benar-benar beda. Sebagian sengaja di-blur, versi lengkapnya ada di file. Contoh pakai produk fiktif, bukan data hasil iklan.</figcaption></figure>
-      <figure class="shot"><img src="preview-testing-campaign.jpg" width="1200" height="864" loading="lazy" decoding="async" alt="Cuplikan Framework Testing Campaign: sembilan langkah dalam tiga fase (sebagian di-blur)"><figcaption><b>Framework Testing Campaign.</b> Sembilan langkah dari angka sampai keputusan, dibagi tiga fase: persiapan, setup, jalan. Sebagian sengaja di-blur, versi lengkapnya ada di file.</figcaption></figure>
-      <figure class="shot"><img src="preview-kalkulator.jpg" width="1100" height="690" loading="lazy" decoding="async" alt="Cuplikan ROAS Kalkulator: sheet Break-even dan batas rugi"><figcaption><b>ROAS Kalkulator.</b> Isi harga, fee, dan budget test. Batas rugi per penjualan, break-even ROAS, dan spend minimum per konsep kehitung otomatis. Angka di cuplikan ini contoh.</figcaption></figure>
-      <figure class="shot"><img src="preview-sop.jpg" width="909" height="1287" loading="lazy" decoding="async" alt="Cuplikan SOP Evaluasi: langkah optimasi per tahap funnel"><figcaption><b>SOP Evaluasi dan Optimasi.</b> Target tiap tahap funnel, dan apa yang dikerjain kalau angkanya di bawah target. Angkanya titik awal, bukan standar Meta.</figcaption></figure>
-      <figure class="shot"><img src="preview-setup.jpg" width="830" height="630" loading="lazy" decoding="async" alt="Cuplikan Panduan Setup Campaign: tes event di Events Manager"><figcaption><b>Panduan Setup Campaign.</b> Pasang Pixel, lalu tes event di Events Manager (PageView, AddToCart, InitiateCheckout, Purchase) sebelum iklan nyala. Langkahnya pakai screenshot.</figcaption></figure>
-    </div>
-    <h3 style="margin:30px 0 10px;font-size:22px">Setelah 7 hari ngikutin urutannya, lu bakal:</h3>
-    <ul class="outs">
-      <li>Punya iklan yang udah jalan di Meta Ads, lu setup sendiri</li>
-      <li>Bisa nentuin batas rugi, target ROAS dan budget test sebelum iklan nyala</li>
-      <li>Bisa tracking dan optimasi kalau ada kebocoran di tiap tahap</li>
-      <li>Punya aturan tertulis buat mutusin tahan, benerin, matiin, atau scale iklan</li>
-    </ul>
-    <p class="muted small">Hasil tiap orang bisa berbeda. Kalau iklan pertama lu belum berhasil, at least lu punya data dan berhenti di batas rugi yang udah lu tulis, bukan kebablasan.</p>
-    <a class="btn" href="#beli" data-cta="isi" data-go="pricing" data-to="beli" style="margin-top:22px">Ya, Gue Mau Frameworknya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="muted small">Ini hasil klien gue ya, bukan janji hasil. Budget klien ini juga jauh di atas budget test buat pemula, dan hasil tiap produk pasti beda-beda tergantung produk, market, dan eksekusinya.</p>
+    <p style="margin-top:24px">Beberapa akun yang pernah gue tangani:</p>
+    <div class="clients"><div class="c"><img src="rinanti-hasari.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Rinanti Hasari"></div><div class="c"><img src="romy-rafael.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Romy Rafael"></div><div class="c"><img src="bossexcel.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram bossexcel.id"></div><div class="c"><img src="coach-alfian.jpg" width="1265" height="340" loading="lazy" decoding="async" alt="Profil Instagram Coach Alfian"></div></div>
   </div>
 </section>
 
 <section class="s-light" id="beli">
   <div class="wrap">
     <div class="pcard">
-      <div class="who pwho">
-        <img src="cover-framework.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Cover Framework Anti Boncos Launch: 6 file tertulis">
-        <div><b>Framework Anti Boncos Launch</b><span>6 file tertulis, ramah pemula, langsung contek.</span></div>
+      <div class="pt">
+        <img src="cover-framework.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Cover Framework Anti Boncos Launch">
+        <div><b>Framework Anti Boncos Launch</b><span>Ngiklan Meta Ads dari nol, mulai dari batas rugi.</span></div>
       </div>
-      <table class="stack"><tbody><tr><td>Prompt Research ICP</td><td>PDF</td></tr><tr><td>Framework Testing Creative</td><td>PDF</td></tr><tr><td>Panduan Advanced Setup Campaign</td><td>PDF</td></tr><tr><td>ROAS Kalkulator + Forecasting</td><td>Excel + PDF</td></tr><tr><td>Kamus Metric + Dashboard</td><td>PDF</td></tr><tr><td>Framework Testing Campaign & SOP Evaluasi dan Optimasi</td><td>PDF</td></tr></tbody></table>
-      <div class="price"><b>Rp99.000</b><span class="muted small" style="display:block;margin-top:6px">sekali bayar, semua 6 file</span></div>
+      <table class="stack"><tbody>
+        <tr><td>Prompt Research ICP</td><td>PDF</td></tr>
+        <tr><td>Framework Testing Creative</td><td>PDF</td></tr>
+        <tr><td>Panduan Advanced Setup Campaign</td><td>PDF</td></tr>
+        <tr><td>ROAS Kalkulator + Forecasting</td><td>Excel + PDF</td></tr>
+        <tr><td>Kamus Metric + Dashboard</td><td>PDF</td></tr>
+        <tr><td>Framework Testing Campaign &amp; SOP Evaluasi</td><td>PDF</td></tr>
+      </tbody></table>
+      <div class="price"><b>Rp99.000</b><span>sekali bayar, semua 6 file</span></div>
       <a class="btn block" href="#form" data-cta="harga" data-go="checkout" style="margin-top:22px">Ambil Frameworknya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="ck"><b>Checkout 1 menit.</b> Isi nama, nomor WhatsApp, dan email, pilih VA, GoPay, DANA, atau QRIS, lalu klik Kirimkan. Pastiin email dan WhatsApp-nya benar, produknya dikirim ke sana.</div>
+    <div class="ck"><b>Checkout 1 menit.</b> Isi nama, nomor WhatsApp, dan email, pilih VA, GoPay, DANA, atau QRIS, lalu klik Kirimkan. Link file dikirim ke email dan WhatsApp itu, jadi pastiin dua-duanya benar.</div>
     <div class="form-embed" id="form">
       <iframe id="myiframe" width="100%" frameborder="0" title="Form checkout Framework Anti Boncos Launch" data-src="https://ejja-arf.myscalev.com/checkout-anti-boncos-launch-kit"></iframe>
     </div>
@@ -356,20 +280,19 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
 <section class="s-navy" id="cocok">
   <div class="wrap cols">
     <div class="yes">
-      <h3>Cocok kalau lu yang</h3>
+      <h3>Cocok kalau lu</h3>
       <ul>
-        <li>Punya produk digital dan mau mulai ngiklan di Meta Ads, tapi belum berani</li>
-        <li>Mau mulai dengan batas rugi dan urutan kerja yang jelas</li>
-        <li>Lebih suka file tertulis yang bisa langsung diikutin daripada nonton kelas</li>
+        <li>Punya produk digital dan halaman jualan, tapi belum pernah atau belum berani ngiklan</li>
+        <li>Mau mulai dengan batas rugi yang jelas, bukan nebak</li>
+        <li>Lebih suka panduan tertulis yang bisa langsung diikutin</li>
       </ul>
     </div>
     <div class="no">
-      <h3>Kurang cocok kalau lu</h3>
+      <h3>Mungkin kurang cocok kalau lu</h3>
       <ul>
-        <li>Belum punya produk atau halaman jualan. Framework ini buat ngiklanin produk yang udah ada</li>
+        <li>Belum punya produk atau halaman jualan</li>
         <li>Belum siap nyisihin budget buat nge-test iklan</li>
-        <li>Udah rutin ngiklan dan paham baca funnel. Sebagian isinya bakal terasa familiar, nilai tambahnya di aturan tertulis dan urutan kerjanya</li>
-        <li>Nyari orang yang jalanin iklannya buat lu (DM aja, gue bisa bantu)</li>
+        <li>Udah rutin ngiklan dan paham baca funnel. Kemungkinan sebagian besar isinya udah lu tau</li>
       </ul>
     </div>
   </div>
@@ -378,21 +301,19 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
 <section class="s-light" id="faq">
   <div class="wrap">
     <h2>Yang biasanya ditanyain</h2>
-    <details><summary>Gue belum pernah buka Ads Manager, bisa?</summary><p>Bisa. Ikutin langkahnya satu per satu sambil buka Ads Manager. Kalau belum pernah buka sama sekali, siapin waktu lebih.</p></details>
-    <details><summary>Budget awalnya berapa?</summary><p>Lu yang nentuin, karena budget test itu batas rugi lu sendiri. ROAS Kalkulator ngitung batas rugi per penjualan dan spend minimum per konsep dari harga dan margin produk lu, lalu nunjukin berapa konsep yang sanggup dinilai penuh dengan budget segitu. Gak ada angka tebakan.</p></details>
-    <details><summary>Harus punya landing page dulu?</summary><p>Iya, framework ini nganggep produk lu udah punya halaman jualan dan checkout. Panduan Setup Campaign bahas cara masang Pixel di sana dan ngetes event-nya di Test Events.</p></details>
-    <details><summary>Filenya dikirim ke mana, formatnya apa?</summary><p>Setelah bayar, link file dikirim ke email dan WhatsApp yang lu isi di form. Isinya file PDF plus 1 file Excel (kalkulator). PDF bisa dibaca di HP, kalkulatornya lebih enak dipakai di laptop.</p></details>
-    <details><summary>Ini course?</summary><p>Bukan. Ini 6 file tertulis: prompt, panduan, kalkulator, dan SOP. Gak ada video.</p></details>
-    <details><summary>Dijamin dapet sales?</summary><p>Gak ada yang bisa jamin, termasuk gue. Yang lu dapet: batas rugi yang jelas, urutan kerja, dan aturan buat ambil keputusan.</p></details>
-    <details><summary>Gimana kalau produk gue emang belum dibutuhin orang?</summary><p>Itu mungkin. Framework ini gak bisa nyelametin produk yang gak dicari. Bedanya, lu bakal tau dari data yang bisa dipercaya, sebelum budget habis.</p></details>
-    <details><summary>Ada garansi?</summary><p>Garansi uang kembali 100% kalau setelah bayar filenya gak kekirim dalam 24 jam.</p></details>
+    <details><summary>Gue belum punya followers, emang bisa?</summary><p>Bisa kok. Iklan Meta nayang ke orang yang belum follow lu, jadi jumlah followers gak nentuin iklan bisa jalan atau gak. Yang lebih ngaruh itu produk, creative, dan halaman jualannya, dan bagian itu yang dibahas di framework.</p></details>
+    <details><summary>Gue belum pernah buka Ads Manager, bisa?</summary><p>Bisa. Panduan setup-nya mulai dari bikin fan page dan akun iklan, dan tiap langkah ada screenshot-nya. Kalau belum pernah buka sama sekali, santai aja, kasih waktu sedikit lebih lama.</p></details>
+    <details><summary>Budget iklannya berapa?</summary><p>Lu yang nentuin, soalnya budget test itu batas rugi lu sendiri. Kalkulatornya bantu nunjukin berapa konsep iklan yang sanggup dinilai penuh dengan budget segitu, dan File 6 bahas cara nilai konsep yang datanya belum penuh.</p></details>
+    <details><summary>Filenya dikirim ke mana, formatnya apa?</summary><p>Link file dikirim ke email dan WhatsApp yang lu isi di form. Isinya file PDF plus 1 file Excel (kalkulator). PDF enak dibaca di HP, kalkulatornya lebih enak dipakai di laptop.</p></details>
+    <details><summary>Dijamin dapet penjualan?</summary><p>Jujur, gak ada yang bisa jamin, termasuk gue. Yang bisa gue kasih: batas rugi yang jelas, urutan kerja, sama aturan buat ambil keputusan. Kalau iklan pertama belum berhasil, setidaknya lu berhenti di batas yang udah lu tentuin dan punya data buat perbaikan berikutnya.</p></details>
+    <details><summary>Ada garansi?</summary><p>Uang kembali 100% kalau setelah bayar filenya gak kekirim dalam 24 jam.</p></details>
   </div>
 </section>
 
-<section class="final s-deep" id="penutup">
+<section class="s-deep" id="penutup">
   <div class="wrap">
-    <h2>Jangan sia-siain potensi produk lu</h2>
-    <p class="lead">Produk lu udah jadi. Yang kurang tinggal urutan kerja dan batas rugi yang jelas sebelum iklan nyala. 6 file, Rp99.000, sekali bayar.</p>
+    <h2>Produk lu udah jadi, sayang kalau belum dicoba diiklanin.</h2>
+    <p class="lead">Pelan-pelan aja: mulai dari batas rugi yang lu hitung sendiri, terus ikutin 6 file-nya sampai iklan nyala. Rp99.000, sekali bayar.</p>
     <a class="btn" href="#beli" data-cta="penutup" data-go="pricing" data-to="beli">Ambil Frameworknya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="disc"><strong>Disclaimer:</strong> Hasil tiap orang bisa berbeda tergantung produk, market, dan eksekusinya. Angka di halaman ini hasil klien gue, bukan janji hasil buat siapa pun.</p>
   </div>
@@ -412,37 +333,79 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
   function pixel(name, params) { if (typeof fbq === 'function') fbq('track', name, params); }
   function modKey(e) { return e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1; }
 
-  // data-go="checkout" (tombol harga + sticky): AddToCart, lalu scroll ke form Scalev yang tertanam (#form).
-  // data-go="pricing" (hero + penutup): hanya scroll, tanpa AddToCart. Target scroll di data-to.
-  var lastATC = 0;
-  var formEl = document.getElementById('form');
-  function goCheckout(e) {
-    var a = e.currentTarget, now = Date.now();
-    if (now - lastATC > 1000) {
-      lastATC = now;
-      pixel('AddToCart', { value: PRICE, currency: CURRENCY, content_name: 'Framework Anti Boncos Launch', content_type: 'product' });
-      window.dataLayer.push({ event: 'add_to_cart', value: PRICE, currency: CURRENCY, cta_position: a.getAttribute('data-cta') });
+  // Hero ikut angle iklan: ?a=batasrugi atau ?a=bukti. Tanpa parameter = hero default.
+  var V = {
+    batasrugi: { lab: 'Buat yang masih ragu mulai ngiklan',
+      h: '&ldquo;Kalau duitnya abis dan <span class="hl">gak ada yang beli</span> gimana?&rdquo;',
+      l: 'Pertanyaan ini wajar banget. Caranya: tentuin dulu berapa yang boleh habis, sebelum iklan nyala. Lu bisa coba hitung batas rugi produk lu di bawah, gratis dan gak perlu daftar. Framework lengkapnya nemenin dari situ sampai iklan jalan, termasuk kapan sebaiknya berhenti.' },
+    bukti: { lab: 'Hasil klien gue &middot; 10 Sep - 20 Okt 2026',
+      h: 'Cara gue ngiklanin <span class="hl">produk digital klien.</span>',
+      l: 'Salah satunya dapet ROAS 2,96x (ini hasil klien ya, bukan janji hasil). Urutan kerjanya gue tulis jadi 6 file buat lu yang udah punya produk digital tapi belum pernah ngiklan, mulai dari batas rugi yang bisa lu coba hitung di bawah.' }
+  };
+  try {
+    var v = V[new URLSearchParams(location.search).get('a')];
+    if (v) { document.getElementById('h-lab').innerHTML = v.lab; document.getElementById('h-title').innerHTML = v.h; document.getElementById('h-lead').innerHTML = v.l; }
+  } catch (e) {}
+
+  // Kalkulator mini
+  function num(id) { return parseInt(String(document.getElementById(id).value).replace(/\D/g, ''), 10) || 0; }
+  function rp(n) { return 'Rp' + Math.round(n).toLocaleString('id-ID'); }
+  var usedCalc = false;
+  function calc() {
+    var h = num('c-harga'), f = num('c-fee'), b = num('c-budget');
+    var cpa = h - f, out = document.getElementById('o-text');
+    if (h <= 0 || cpa <= 0) {
+      ['o-cpa','o-roas','o-min','o-n'].forEach(function (id) { document.getElementById(id).textContent = '-'; });
+      out.className = 'verdict warn';
+      out.textContent = h <= 0 ? 'Isi harga jual dulu.' : 'Biaya per penjualan lebih besar atau sama dengan harga jual, jadi tiap penjualan udah rugi sebelum iklan. Cek lagi angkanya.';
+      return;
     }
-    if (modKey(e)) return;
-    e.preventDefault();
-    if (formEl) formEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    var roas = h / cpa, min = 2 * cpa, n = Math.floor(b / min);
+    document.getElementById('o-cpa').textContent = rp(cpa);
+    document.getElementById('o-roas').textContent = roas.toFixed(2).replace('.', ',') + 'x';
+    document.getElementById('o-min').textContent = rp(min);
+    document.getElementById('o-n').textContent = n + ' konsep';
+    var t = 'Artinya: kalau biaya iklan buat dapet 1 pembeli lewat dari ' + rp(cpa) + ', tiap penjualan bakal rugi. Satu konsep iklan sebaiknya dikasih spend sekitar ' + rp(min) + ' dulu sebelum dinilai. ';
+    if (b <= 0) { t += 'Isi budget test buat lihat berapa konsep yang sanggup lu nilai.'; out.className = 'verdict'; }
+    else if (n >= 4) { t += 'Dengan budget ' + rp(b) + ', lu bisa nilai ' + n + ' konsep penuh. Udah cukup buat test 4 sampai 5 konsep yang beda.'; out.className = 'verdict'; }
+    else { t += 'Dengan budget ' + rp(b) + ', ' + n + ' konsep bisa dinilai penuh. Lu tetap bisa jalanin 4 sampai 5 konsep sekaligus: framework-nya pakai vonis dua tahap, jadi konsep yang spend-nya belum sampai ' + rp(min) + ' tetap bisa dinilai dari sinyal awalnya.'; out.className = 'verdict'; }
+    out.textContent = t;
   }
+  ['c-harga','c-fee','c-budget'].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener('input', function () {
+      var d = el.value.replace(/\D/g, '');
+      el.value = d ? parseInt(d, 10).toLocaleString('id-ID') : '';
+      calc();
+      if (!usedCalc) { usedCalc = true; window.dataLayer.push({ event: 'calc_used' }); if (typeof clarity === 'function') clarity('set', 'calc_used', '1'); }
+    });
+  });
+  calc();
+
+  // AddToCart: sekali per kunjungan.
+  var sentATC = false;
+  function sendATC(source) {
+    if (sentATC) return;
+    sentATC = true;
+    pixel('AddToCart', { value: PRICE, currency: CURRENCY, content_name: 'Framework Anti Boncos Launch', content_type: 'product' });
+    window.dataLayer.push({ event: 'add_to_cart', value: PRICE, currency: CURRENCY, cta_position: source });
+  }
+  var formEl = document.getElementById('form');
   Array.prototype.forEach.call(document.querySelectorAll('[data-cta]'), function (a) {
-    if (a.getAttribute('data-go') === 'checkout') {
-      a.addEventListener('click', goCheckout);
-    } else {
-      a.addEventListener('click', function (e) {
-        window.dataLayer.push({ event: 'click_to_pricing', cta_position: a.getAttribute('data-cta') });
-        var t = document.getElementById(a.getAttribute('data-to') || 'beli');
-        if (t && !modKey(e)) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-      });
-    }
+    a.addEventListener('click', function (e) {
+      var go = a.getAttribute('data-go');
+      if (go === 'checkout') sendATC(a.getAttribute('data-cta'));
+      else window.dataLayer.push({ event: 'click_cta', cta_position: a.getAttribute('data-cta') });
+      if (modKey(e)) return;
+      var t = go === 'checkout' ? formEl : document.getElementById(a.getAttribute('data-to') || 'beli');
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
   });
 
-  // Embed Scalev: dimuat saat mendekati layar. Resize dan redirect pasca-bayar mengikuti snippet resmi Scalev.
+  // Embed Scalev
   var iframe = document.getElementById('myiframe');
   var SCALEV_ORIGIN = 'https://ejja-arf.myscalev.com';
-  var EXTRA = 300; // cadangan px di bawah form: naikkan kalau form masih ke-scroll di dalam iframe, turunkan kalau jarak kosongnya kebesaran
+  var EXTRA = 300;
   function resizeIframe(height) { iframe.style.height = (Math.ceil(height) + EXTRA) + 'px'; }
   function isUrl(str) { try { new URL(str); return true; } catch (_) { return false; } }
   function isJSONObject(str) { try { var p = JSON.parse(str); return typeof p === 'object' && p !== null; } catch (e) { return false; } }
@@ -456,13 +419,17 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
       if (message && message.type === 'resize' && +message.height > 0) { resizeIframe(+message.height); }
     }
   }, false);
+  // Klik pertama ke dalam form Scalev dihitung AddToCart (kalau belum lewat tombol).
+  window.addEventListener('blur', function () {
+    setTimeout(function () { if (document.activeElement === iframe) sendATC('form'); }, 0);
+  });
   function loadForm() { if (!iframe.getAttribute('src')) iframe.src = iframe.getAttribute('data-src'); }
   if ('IntersectionObserver' in window) {
     var fo = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { loadForm(); fo.disconnect(); } }, { rootMargin: '800px 0px' });
     fo.observe(iframe);
   } else { loadForm(); }
 
-  // ViewContent sekali: scroll melewati 30% halaman atau 10 detik di halaman.
+  // ViewContent sekali: scroll lewat 30% atau 10 detik.
   var sentVC = false;
   function viewContent() {
     if (sentVC) return;
@@ -476,14 +443,14 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
     if ((h.scrollTop + window.innerHeight) / h.scrollHeight > 0.3) viewContent();
   }, { passive: true });
 
-  // Sticky bar mobile: muncul setelah hero, sembunyi di bagian harga dan penutup.
+  // Sticky bar mobile: muncul setelah kalkulator, sembunyi di bagian harga dan penutup.
   var sticky = document.getElementById('sticky');
-  var hero = document.querySelector('.hero');
+  var calcSec = document.getElementById('kalkulator');
   var hide = [document.getElementById('beli'), document.getElementById('penutup')];
-  var heroOut = false, seen = [false, false];
-  function update() { sticky.classList.toggle('on', heroOut && !seen[0] && !seen[1]); }
+  var past = false, seen = [false, false];
+  function update() { sticky.classList.toggle('on', past && !seen[0] && !seen[1]); }
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; update(); }).observe(hero);
+    new IntersectionObserver(function (e) { past = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; update(); }).observe(calcSec);
     hide.forEach(function (el, i) {
       new IntersectionObserver(function (e) { seen[i] = e[0].isIntersecting; update(); }).observe(el);
     });
