@@ -81,7 +81,7 @@ section.hero{padding:28px 0 60px;background:radial-gradient(700px 420px at 100% 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:after{animation:none;display:none}}
 
 /* kalkulator */
-.calc{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:22px 18px;box-shadow:0 12px 34px rgba(12,21,56,.08)}
+.calc{--muted:#475173;--rule:#cdd4e6;--fg:#0b1022;color:#0b1022;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:22px 18px;box-shadow:0 12px 34px rgba(12,21,56,.08)}
 .calc .row{display:grid;gap:6px;margin-bottom:14px}
 .calc label{font-weight:700;font-size:15.5px}
 .calc label small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
@@ -170,6 +170,23 @@ footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
 .bar-sticky .btn{padding:13px 20px;font-size:16px;white-space:nowrap}
 @media(min-width:720px){body{font-size:18px;padding-bottom:0}.bar-sticky{display:none}section{padding:84px 0}.wrap{max-width:720px}}
 @media(prefers-reduced-motion:reduce){.bar-sticky{transition:none}}
+.qs{list-style:none;margin:6px 0 22px}.qs li{padding:12px 16px;margin-bottom:10px;background:#fff;border-left:4px solid #4d7cff;border-radius:8px;font-size:16.5px;font-style:italic;box-shadow:0 2px 8px rgba(12,21,56,.05)}
+.three{list-style:none;counter-reset:t;margin:18px 0 22px}
+.three li{counter-increment:t;position:relative;padding:0 0 16px 46px}
+.three li:before{content:counter(t);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:#0c1538;color:#fff;display:grid;place-items:center;font:700 16px Sora,sans-serif}
+.three b{display:block;font-size:18px}
+.three span{color:var(--muted);font-size:16px}
+.ans{list-style:none;margin:24px 0;display:grid;gap:14px}
+.ans li{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+.ans q{display:block;font-style:italic;color:var(--muted);font-size:16px;margin-bottom:8px;quotes:"\201C" "\201D"}
+.ans b{display:block;font-size:18px;line-height:1.3;color:var(--fg)}
+.ans span{display:block;font-size:15.5px;line-height:1.55;color:var(--muted);margin-top:4px}
+.ans em{display:inline-block;margin-top:8px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--num);border:1px solid var(--num);border-radius:999px;padding:1px 10px}
+.alt{list-style:none;margin:18px 0 22px}
+.alt li{padding:14px 0;border-top:1px solid var(--rule)}
+.alt li:last-child{border-bottom:1px solid var(--rule)}
+.alt b{display:block;font-size:17.5px}
+.alt span{display:block;color:var(--muted);font-size:15.5px;line-height:1.55;margin-top:3px}
 </style>
 </head>
 <body>
@@ -179,17 +196,39 @@ footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
     <div class="top"><b>@ejjaarf</b><span>Meta Ads Specialist</span></div>
     <span class="lab" id="h-lab">Buat yang punya produk digital, belum pernah ngiklan</span>
     <h1 id="h-title">Sebelum ngiklan di Meta Ads, <span class="hl">hitung dulu batas ruginya.</span></h1>
-    <p class="lead" id="h-lead">Wajar kok kalau masih ragu ngiklan karena takut duitnya habis tapi gak ada yang beli. Gue juga selalu mulai dari situ tiap pegang iklan klien: hitung dulu batas ruginya, baru jalan pelan-pelan dari bikin fan page sampai optimasi. Lu bisa coba kalkulatornya di bawah, gratis dan gak perlu daftar.</p>
+    <p class="lead" id="h-lead">Produk lu udah jadi, mungkin malah udah ada yang beli lewat konten. Lu juga tau iklan bisa bawa lebih banyak pembeli. Tapi tiap mau mulai, yang kepikiran justru: gimana kalau duitnya habis dan gak ada yang beli? Framework ini mulai dari pertanyaan itu, terus nemenin lu step by step sampai iklannya jalan.</p>
     <a class="btn" href="#kalkulator" data-cta="hero" data-go="calc" data-to="kalkulator">Coba hitung dulu<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="facts">Framework lengkapnya <b>Rp99.000</b> sekali bayar &middot; 6 file tertulis &middot; dikirim ke email dan WhatsApp</p>
   </div>
 </section>
 
-<section class="s-light" id="kalkulator">
+<section class="s-light" id="situasi">
+  <div class="wrap">
+    <span class="lab">Mungkin ini lu</span>
+    <h2>Produknya udah ada yang beli, tapi iklannya gak pernah jadi dinyalain</h2>
+    <p>Biasanya ceritanya mirip. Lu bikin produk digital, rajin posting konten, dan beberapa orang beli. Senang, tapi penjualannya naik-turun ngikutin postingan: kalau kontennya lagi rame ada yang beli, kalau lagi sepi ya ikut sepi.</p>
+    <p>Lu tau iklan Meta bisa bantu produk lu dilihat lebih banyak orang, bukan cuma followers. Udah pernah buka Ads Manager, mungkin juga udah nonton beberapa tutorial. Tapi tiap mau klik Publish, kepikiran hal yang sama:</p>
+    <ul class="qs">
+      <li>&ldquo;Kalau duitnya abis dan gak ada yang beli gimana?&rdquo;</li>
+      <li>&ldquo;Gue belum pernah ngiklan dan gak ngerti baca angka di Ads Manager.&rdquo;</li>
+      <li>&ldquo;Kapan harus stop, kapan lanjut, kapan scale?&rdquo;</li>
+      <li>&ldquo;Follower gue belum banyak, emang bisa?&rdquo;</li>
+    </ul>
+    <p>Itu wajar banget. Yang bikin ragu biasanya bukan karena lu gak mampu, tapi karena belum punya tiga hal ini:</p>
+    <ol class="three">
+      <li><b>Batas rugi yang jelas</b><span>Berapa yang boleh habis buat nge-test, ditentuin sebelum iklan nyala.</span></li>
+      <li><b>Urutan kerja</b><span>Harus ngapain duluan, dari bikin fan page sampai klik Publish.</span></li>
+      <li><b>Aturan berhenti</b><span>Kapan iklan di-stop, ditahan, atau dilanjutin, tanpa nebak-nebak.</span></li>
+    </ol>
+    <p>Framework Anti Boncos Launch isinya tiga hal itu, ditulis step by step. Kita mulai dari yang paling bikin takut dulu: duitnya.</p>
+  </div>
+</section>
+
+<section class="s-navy" id="kalkulator">
   <div class="wrap">
     <span class="lab">Kalkulator batas rugi &middot; gratis</span>
-    <h2>Isi 3 angka, lihat batas rugi lu</h2>
-    <p class="muted">Pakai angka produk lu sendiri ya. Hitungannya jalan di HP lu aja, gak ada data yang dikirim ke mana-mana.</p>
+    <h2>Coba hitung batas rugi produk lu</h2>
+    <p class="muted">Isi 3 angka pakai angka produk lu sendiri ya. Hitungannya jalan di HP lu aja, gak ada data yang dikirim ke mana-mana.</p>
     <div class="calc">
       <div class="row"><label for="c-harga">Harga jual produk</label><div class="inp"><span>Rp</span><input id="c-harga" inputmode="numeric" autocomplete="off" value="99.000"></div></div>
       <div class="row"><label for="c-fee">Biaya per penjualan<small>Fee payment gateway, platform, atau biaya lain tiap ada yang beli</small></label><div class="inp"><span>Rp</span><input id="c-fee" inputmode="numeric" autocomplete="off" value="3.000"></div></div>
@@ -208,18 +247,17 @@ footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
   </div>
 </section>
 
-<section class="s-deep" id="isi">
+<section class="s-light" id="isi">
   <div class="wrap">
     <span class="lab">Isi framework</span>
-    <h2>6 file, disusun jadi urutan 7 hari</h2>
-    <p class="muted">Semuanya dalam bentuk tulisan, jadi enak dibuka pelan-pelan sambil lu ngerjain langsung di Ads Manager.</p>
-    <ul class="files">
-      <li><span class="n">01</span><div><b>Prompt Research ICP</b><span class="d">Cari tau siapa calon pembeli lu, masalahnya apa, dan bahasa yang mereka pakai. Hari 1&ndash;2.</span></div></li>
-      <li><span class="n">02</span><div><b>Framework Testing Creative</b><span class="d">Gali angle iklan dari 5 sumber, bikin 4&ndash;5 konsep yang beda beneran, dan aturan nentuin creative yang menang. Hari 2&ndash;4.</span></div></li>
-      <li><span class="n">03</span><div><b>Panduan Advanced Setup Campaign</b><span class="d">Dari bikin fan page dan akun iklan, pasang Pixel, tes event, sampai klik Publish. Pakai screenshot tiap langkah. Hari 3&ndash;4.</span></div></li>
-      <li><span class="n">04</span><div><b>ROAS Kalkulator + Forecasting (Excel)</b><span class="d">Versi lengkap kalkulator di atas: batas rugi, budget test, proyeksi hasil, dan dashboard per konsep. Hari 1 dan 6&ndash;7.</span></div></li>
-      <li><span class="n">05</span><div><b>Kamus Metric + Dashboard</b><span class="d">Arti tiap angka di Ads Manager, urutan bacanya, dan kalau angkanya aneh harus curiga ke mana. Hari 6&ndash;7.</span></div></li>
-      <li><span class="n">06</span><div><b>Framework Testing Campaign &amp; SOP Evaluasi</b><span class="d">Kapan mulai nilai iklan, dan aturan tertulis buat STOP, TEST ULANG, KILL, LANJUTKAN, atau TAHAN. Hari 4 dan 7.</span></div></li>
+    <h2>Tiap hal yang bikin lu ragu, ada jawabannya</h2>
+    <p class="muted">6 file tertulis, disusun jadi urutan 7 hari. Enak dibuka pelan-pelan sambil ngerjain langsung di Ads Manager.</p>
+    <ul class="ans">
+      <li><q>Kalau duitnya abis dan gak ada yang beli gimana?</q><b>ROAS Kalkulator + Forecasting (Excel)</b><span>Lu tentuin batas rugi dan budget test sebelum iklan nyala, terus lihat proyeksi hasilnya. Ini versi lengkap dari kalkulator yang barusan lu coba.</span><em>Hari 1 dan 6&ndash;7</em></li>
+      <li><q>Gimana strateginya biar iklan gue gak boncos?</q><b>Prompt Research ICP + Framework Testing Creative</b><span>Cari tau siapa calon pembeli lu dan bahasa yang mereka pakai, lalu gali angle dari 5 sumber jadi 4&ndash;5 konsep iklan yang beda beneran.</span><em>Hari 1&ndash;4</em></li>
+      <li><q>Gue belum pernah ngiklan di Meta Ads sama sekali.</q><b>Panduan Advanced Setup Campaign</b><span>Dari bikin fan page dan akun iklan, pasang Pixel, ngetes event, sampai klik Publish. Tiap langkah ada screenshot-nya.</span><em>Hari 3&ndash;4</em></li>
+      <li><q>Gue gak ngerti baca angka di Ads Manager.</q><b>Kamus Metric + Dashboard</b><span>Arti tiap angka, urutan bacanya, dan kalau ada angka yang aneh, lu tau harus curiga ke creative, halaman, atau tracking.</span><em>Hari 6&ndash;7</em></li>
+      <li><q>Kapan harus stop, kapan lanjut, kapan scale?</q><b>Framework Testing Campaign &amp; SOP Evaluasi</b><span>Aturan tertulis buat lima keputusan: STOP, TEST ULANG, KILL, LANJUTKAN, atau TAHAN. Semuanya ngacu ke batas rugi yang lu hitung sendiri.</span><em>Hari 4 dan 7</em></li>
     </ul>
     <div class="peek">
       <figure class="shot"><img src="preview-testing-campaign.jpg" width="1200" height="864" loading="lazy" decoding="async" alt="Cuplikan Framework Testing Campaign: sembilan langkah dalam tiga fase (sebagian di-blur)"><figcaption><b>Cuplikan File 6.</b> Sembilan langkah dari angka sampai keputusan. Sebagian sengaja di-blur.</figcaption></figure>
@@ -250,8 +288,28 @@ footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
   </div>
 </section>
 
+<section class="s-deep" id="kenapa">
+  <div class="wrap">
+    <span class="lab">Kenapa framework ini</span>
+    <h2>Pilihan buat mulai ngiklan ada banyak, ini bedanya</h2>
+    <p>Semua pilihan di bawah ini sah kok, cuma tiap pilihan ada plus-minusnya:</p>
+    <ul class="alt">
+      <li><b>Belajar sendiri dari YouTube dan konten gratis</b><span>Banyak yang bagus. Tapi potongannya kepisah-pisah, lu harus nyusun urutannya sendiri, dan jarang ada yang bilang kapan lu harus berhenti.</span></li>
+      <li><b>Ikut kelas atau mentoring</b><span>Lebih lengkap, tapi biasanya harganya jauh lebih mahal dan butuh waktu nonton berjam-jam sebelum mulai.</span></li>
+      <li><b>Pakai jasa iklan</b><span>Paling praktis, tapi ada fee bulanan, dan buat budget test yang masih kecil sering belum masuk hitungan.</span></li>
+      <li><b>Nekat jalan tanpa aturan</b><span>Bisa juga. Cuma di sini biasanya budget kepakai lebih banyak dari yang direncanain, karena gak ada titik berhentinya.</span></li>
+    </ul>
+    <p>Framework ini buat lu yang mau jalanin iklan sendiri, tapi pakai urutan dan aturan yang jelas. Harganya Rp99.000, kira-kira setengah dari spend minimum satu konsep iklan di contoh kalkulator tadi. Jadi kalau framework ini bantu lu gak salah ambil keputusan di satu konsep aja, biayanya udah ketutup.</p>
+    <a class="btn" href="#beli" data-cta="kenapa" data-go="pricing" data-to="beli" style="margin-top:6px">Lihat harganya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
 <section class="s-light" id="beli">
   <div class="wrap">
+    <div style="text-align:center;margin-bottom:26px">
+      <h2>Ambil Frameworknya Sekarang</h2>
+      <p class="lead" style="margin:0">Gak perlu nunda iklan pertama lu lagi. Batas rugi, urutan kerja dari bikin fan page sampai Publish, dan aturan kapan harus berhenti atau lanjut udah gue tulisin semua. Lu tinggal ikutin satu per satu.</p>
+    </div>
     <div class="pcard">
       <div class="pt">
         <img src="cover-framework.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Cover Framework Anti Boncos Launch">
@@ -312,8 +370,8 @@ footer .legal{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:#7f89ad}
 
 <section class="s-deep" id="penutup">
   <div class="wrap">
-    <h2>Produk lu udah jadi, sayang kalau belum dicoba diiklanin.</h2>
-    <p class="lead">Pelan-pelan aja: mulai dari batas rugi yang lu hitung sendiri, terus ikutin 6 file-nya sampai iklan nyala. Rp99.000, sekali bayar.</p>
+    <h2>Bayangin 7 hari dari sekarang</h2>
+    <p class="lead">Batas rugi udah lu tulis, iklan pertama udah jalan, dan lu tau kapan harus berhenti atau lanjut, tanpa nebak. Hasil penjualannya gak ada yang bisa jamin, tapi lu udah gak lagi nunda karena takut. Rp99.000, sekali bayar.</p>
     <a class="btn" href="#beli" data-cta="penutup" data-go="pricing" data-to="beli">Ambil Frameworknya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="disc"><strong>Disclaimer:</strong> Hasil tiap orang bisa berbeda tergantung produk, market, dan eksekusinya. Angka di halaman ini hasil klien gue, bukan janji hasil buat siapa pun.</p>
   </div>
